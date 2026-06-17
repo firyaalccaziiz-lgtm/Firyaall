@@ -1,0 +1,21 @@
+body {margin: 0; background: #b7d0e6;
+  color:#401641;}
+#Firyaal{width: 1050px; margin: auto; background: #d6e4f0;  border: 2px solid #8a6a4b;}
+header{ background: #214f82; color: white; text-align: center;padding: 20px;}
+header h1 {margin: 0; font-size: 50p;}
+#xogta {display: flex;}
+.Nav {width: 220px; background: #efefef; padding-top: 60px;}
+.Nav ul {list-style: none;}
+.Nav a{text-decoration: none;}
+.main{flex: 1;padding: 20px;}
+.CNS { background: #315aa8;  color: white;  text-align: center;
+  padding: 25px; border: 3px dashed #f2e58a;}
+.CNS h2 { margin: 0;}
+.wararka { margin-top: 25px;}
+.wararka img {  width: 155px;  float: left;  margin-right: 15px;}
+.wararka p { font-size: 18px; color: #3b2457;}
+#h2{clear: both; margin-top: 20px;font-size: 22px;font-weight: bold; color: #4a1847;  border-bottom: 4px solid #214f82; padding-bottom: 5px;}
+.Wadamadda{  font-size: 18;margin-top: 20px;}
+footer {background: #214f82; color: white; text-align: center;padding: 10px;font-size: 25px;}
+.Nav a:hover{background-color: #ff0000;
+  color: #ffffff;}
