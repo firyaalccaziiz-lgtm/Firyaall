@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firyaal Fragrances - About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-info-box {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: #fbfbfb;
+            padding: 30px;
+            border-left: 5px solid #9b59b6;
+            border-radius: 4px;
+        }
+        .form-container {
+            max-width: 550px;
+            margin: 40px auto;
+            padding: 35px;
+            border: 1px solid #eaeaea;
+            border-radius: 10px;
+            background-color: #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+        }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 7px; font-weight: 600; color: #444; }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 15px;
+        }
+        .btn-submit {
+            width: 100%; padding: 14px; background-color: #27ae60; color: white;
+            border: none; border-radius: 5px; font-size: 17px; font-weight: bold; cursor: pointer; transition: 0.3s;
+        }
+        .btn-submit:hover { background-color: #219653; }
+    </style>
+</head>
+<body>
+    <header>
+<div class="logo-container" style="display: flex; flex-direction: column; align-items: flex-start; text-decoration: none;">
+    <div style="font-family: 'Montserrat', sans-serif; font-size: 28px; font-weight: 800; line-height: 1; letter-spacing: -1px;">
+        <span style="color: #111111;">F</span><span style="color: #9b59b6; font-weight: 300;">F</span>
+    </div>
+    <span style="font-family: 'Montserrat', sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 2px; color: #555555; margin-top: 3px; text-transform: uppercase;">
+        FIRYAAL FRAGRANCES
+    </span>
+</div>
+    
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Products</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="about.html" class="active">About Us</a>
+        </nav>
+    </header>
+
+    <h2 class="page-title">About Us</h2>
+
+    <div class="about-info-box">
+        <h3 style="color: #9b59b6; margin-bottom: 10px;">📍 Location & Contact</h3>
+        <p><strong>Company:</strong> Firyaal Fragrances Co.</p>
+        <p><strong>Address:</strong> Degmada Shibis, Gobolka Banadir, Mogadishu, Somalia.</p>
+        <p><strong>Phone Number:</strong> <span style="color: #27ae60; font-weight: bold;">+252 613817431</span></p>
+    </div>
+
+    <div class="form-container">
+        <h3 style="text-align: center; margin-bottom: 25px;">Foomka Dalabka Tooska Ah</h3>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="name">Magacaaga oo Buuxa:</label>
+                <input type="text" id="name" placeholder="Geli magacaaga" required>
+            </div>
+            <div class="form-group">
+                <label for="tel">Lambarkaaga Telfoonka:</label>
+                <input type="tel" id="tel" placeholder="geli lambarkaaga" required>
+            </div>
+            <div class="form-group">
+                <label for="payment">Habka Lacag Bixinta:</label>
+                <select id="payment" required>
+                    <option value="evc">EVC Plus</option>
+                    <option value="zaad">ZAAD Service</option>
+                    <option value="sahal">Sahal</option>
+                    <option value="edahab">E-Dahab</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="msg">Cadarrada aad Dalbanayso & Goobta keenista:</label>
+                <textarea id="msg" rows="4" placeholder="Tusaale: Waxaan rabaa Miss dior, waxaan deganahay deyniile..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Diri Dalabka Hadda</button>
+        </form>
+    </div>
+
+    <footer>
+      <div class="footer-bottom">
+            <p>&copy; 2026 Firyaal Fragrances || All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
